@@ -1,6 +1,5 @@
-package com.petfoodmonitoring.app.view;
+package com.petfoodmonitoring.app;
 
-import com.petfoodmonitoring.app.*;
 import com.petfoodmonitoring.app.config.DatabaseInitializer;
 import com.petfoodmonitoring.app.controller.UserController;
 
